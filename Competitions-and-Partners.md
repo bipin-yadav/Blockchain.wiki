@@ -127,3 +127,4 @@ Blockchain technology allows everyone to hold and make transactions as strangers
 
 ![](http://n6zgo3se7pe2sazc62u1v9qe.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/Blockchain-Usecases-and-Startups.png)
 
+http://n6zgo3se7pe2sazc62u1v9qe.wpengine.netdna-cdn.com/wp-content/uploads/2015/09/Untitled2.png
