@@ -1,1 +1,1 @@
-competition, and existing solutions e.g. Factum, partners
+# Competition, and Existing solutions e.g. Factum, Partners
