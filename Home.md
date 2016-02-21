@@ -1,7 +1,8 @@
 # Competition, and Existing solutions, Partners:
 
 ### Factom:
-records management, record business processes, and address security and compliance issues
+* records management, record business processes, and address security and compliance issues
+* Factom maintains a permanent, time-stamped record of your data in the blockchain. Reduce the cost and complexity of conducting audits, managing records, and complying with government regulations.
 https://github.com/FactomProject/
 https://github.com/FactomProject/FactomDocs/blob/master/Factom_Whitepaper.pdf?raw=true
 ### Epigraph
