@@ -1,6 +1,7 @@
 # Competition, and Existing solutions, Partners:
 
 http://chromaway.com/papers/A-blockchain-based-property-registry.pdf
+http://chromaway.com/research/
 
 https://www.ethereum.org/
 https://ethereum.gitbooks.io/frontier-guide/content/
