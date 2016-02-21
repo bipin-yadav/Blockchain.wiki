@@ -1,5 +1,7 @@
 # Competition, and Existing solutions, Partners:
 
+https://www.ethereum.org/
+
 ### Factom:
 * records management, record business processes, and address security and compliance issues
 * Factom maintains a permanent, time-stamped record of your data in the blockchain. Reduce the cost and complexity of conducting audits, managing records, and complying with government regulations.
