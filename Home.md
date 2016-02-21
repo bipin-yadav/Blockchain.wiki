@@ -1,6 +1,8 @@
 # Competition, and Existing solutions, Partners:
 
 https://www.ethereum.org/
+https://ethereum.gitbooks.io/frontier-guide/content/
+https://github.com/ethereum/
 
 ### Factom:
 * records management, record business processes, and address security and compliance issues
