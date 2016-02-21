@@ -124,3 +124,6 @@ What are blockchain use cases and initiatives taken by financial services indust
 The interest of financial institutions on blockchain is quite evident considering that Santander Bank has identified 20 to 25 use cases for the technology. The bank also estimated that the usage of blockchain by banks can reduce the infrastructure cost by up to $20 billion a year. Other banks such as UBS have set up a blockchain research lab in London, Goldman Sachs has invested in bitcoin startup Circle, and NASDAQ is also experimenting with the technology.
 
 Blockchain technology allows everyone to hold and make transactions as strangers but in a completely transparent manner. There is no mediator in between two people making the transaction, and the entire process becomes easier and cheaper. This concept can be applied to the entire digital world, making any kind of exchange/transactions secure.
+
+![](http://n6zgo3se7pe2sazc62u1v9qe.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/Blockchain-Usecases-and-Startups.png)
+
